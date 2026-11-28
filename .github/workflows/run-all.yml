@@ -3,8 +3,9 @@
 # Needs repository secret DATABASE_URL (Neon direct URL). Also runnable by hand.
 name: run-all
 on:
-  schedule:
-    - cron: "0 7 * * *"   # 07:00 UTC daily
+  # Paused 2026-11-28: the Neon database is over its plan quota. Uncomment to resume.
+  # schedule:
+  #   - cron: "0 7 * * *"   # 07:00 UTC daily
   workflow_dispatch:
 permissions:
   contents: read

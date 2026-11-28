@@ -2,8 +2,9 @@
 # Needs repository secrets DATABASE_URL and ANTHROPIC_API_KEY. Also runnable by hand.
 name: run-all-llm
 on:
-  schedule:
-    - cron: "0 8 * * 0"   # 08:00 UTC Sundays
+  # Paused 2026-11-28: the Neon database is over its plan quota. Uncomment to resume.
+  # schedule:
+  #   - cron: "0 8 * * 0"   # 08:00 UTC Sundays
   workflow_dispatch:
 permissions:
   contents: read
